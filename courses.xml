@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="courses.xsl"?>
+
+<courses>
+    <course>
+        <title>XML технологии</title>
+        <teacher>Борисов И.О.</teacher>
+        <topics>
+            <topic>XML</topic>
+            <topic>XSLT</topic>
+        </topics>
+    </course>
+
+    <course>
+        <title>Веб-разработка</title>
+        <teacher>Борисов И.О.</teacher>
+        <topics>
+            <topic>HTML</topic>
+            <topic>CSS</topic>
+        </topics>
+    </course>
+
+    <course>
+        <title>Программирование на PHP</title>
+        <teacher>Борисов И.О.</teacher>
+        <topics>
+            <topic>XML</topic>
+        </topics>
+    </course>
+
+    <course>
+        <title>Базы данных</title>
+        <teacher>Иванов П.П.</teacher>
+        <topics>
+            <topic>SQL</topic>
+        </topics>
+    </course>
+</courses>
